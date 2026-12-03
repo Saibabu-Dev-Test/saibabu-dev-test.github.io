@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.saibabudevtest.minimaker",
-        "sha256_cert_fingerprints": ["38:4D:23:16:27:FB:94:5C:23:16:A2:DC:E2:82:DC:37:74:57:DA:F2:DD:65:58:FD:8D:CA:04:0B:1B:CA:DA:BC"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.saibabudevtest.minimaker",
+      "sha256_cert_fingerprints": [
+        "38:4D:23:16:27:FB:94:5C:23:16:A2:DC:E2:82:DC:37:74:57:DA:F2:DD:65:58:FD:8D:CA:04:0B:1B:CA:DA:BC"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.saibabudevtest.saiagent",
+      "sha256_cert_fingerprints": [
+        "86:E6:28:E1:B6:68:30:DD:4C:DF:DB:83:97:43:E6:06:12:70:48:DA:F1:FC:3F:F3:EB:0B:07:69:A7:46:90:7E"
+      ]
+    }
+  }
+]
